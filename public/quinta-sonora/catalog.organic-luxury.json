@@ -1,0 +1,113 @@
+{
+  "demo": false,
+  "albums": [
+    {
+      "id": "organic-luxury",
+      "title": "Quinta de Caraíva — Organic Luxury",
+      "genre": "Brazilian organic · Boutique soundscapes",
+      "cover": "cover-golden.svg",
+      "tracks": [
+        {
+          "id": "manha-na-quinta",
+          "number": "01",
+          "title": "Manhã na Quinta",
+          "title_en": "Morning at Quinta",
+          "artist": "Quinta Sonora",
+          "src": "audio/manha-na-quinta.mp3",
+          "duration": 173.589,
+          "demo": false
+        },
+        {
+          "id": "entre-folhas-e-madeira",
+          "number": "02",
+          "title": "Entre Folhas e Madeira",
+          "title_en": "Among Leaves and Timber",
+          "artist": "Quinta Sonora",
+          "src": "audio/entre-folhas-e-madeira.mp3",
+          "duration": 169.56,
+          "demo": false
+        },
+        {
+          "id": "o-essencial-com-muito-charme",
+          "number": "03",
+          "title": "O Essencial com Muito Charme",
+          "title_en": "The Essentials, with Charm",
+          "artist": "Quinta Sonora",
+          "src": "audio/o-essencial-com-muito-charme.mp3",
+          "duration": 163.764,
+          "demo": false
+        },
+        {
+          "id": "do-outro-lado-da-janela",
+          "number": "04",
+          "title": "Do Outro Lado da Janela",
+          "title_en": "Beyond the Window",
+          "artist": "Quinta Sonora",
+          "src": "audio/do-outro-lado-da-janela.mp3",
+          "duration": 199.96,
+          "demo": false
+        },
+        {
+          "id": "reservado-por-natureza",
+          "number": "05",
+          "title": "Reservado por Natureza",
+          "title_en": "Secluded by Nature",
+          "artist": "Quinta Sonora",
+          "src": "audio/reservado-por-natureza.mp3",
+          "duration": 207.96,
+          "demo": false
+        },
+        {
+          "id": "sem-pressa",
+          "number": "06",
+          "title": "Sem Pressa",
+          "title_en": "Unhurried",
+          "artist": "Quinta Sonora",
+          "src": "audio/sem-pressa.mp3",
+          "duration": 184.767,
+          "demo": false
+        },
+        {
+          "id": "aguas-de-caraiva",
+          "number": "07",
+          "title": "Águas de Caraíva",
+          "title_en": "Waters of Caraíva",
+          "artist": "Quinta Sonora",
+          "src": "audio/aguas-de-caraiva.mp3",
+          "duration": 173.136,
+          "demo": false
+        },
+        {
+          "id": "correnteza-sambass-edition",
+          "number": "08",
+          "title": "Correnteza — Sambass Edition",
+          "title_en": "River Current — Sambass Edition",
+          "artist": "Quinta Sonora",
+          "src": "audio/correnteza-sambass-edition.mp3",
+          "duration": 222.8,
+          "demo": false
+        },
+        {
+          "id": "por-de-sol-organico",
+          "number": "09",
+          "title": "Pôr de Sol Orgânico",
+          "title_en": "Organic Sunset",
+          "artist": "Quinta Sonora",
+          "src": "audio/por-de-sol-organico.mp3",
+          "duration": 226.247,
+          "demo": false
+        },
+        {
+          "id": "quando-o-rio-vira-ouro",
+          "number": "10",
+          "title": "Quando o Rio Vira Ouro",
+          "title_en": "When the River Turns Gold",
+          "artist": "Quinta Sonora",
+          "src": "audio/quando-o-rio-vira-ouro.mp3",
+          "duration": 209.592,
+          "demo": false
+        }
+      ]
+    }
+  ]
+}
