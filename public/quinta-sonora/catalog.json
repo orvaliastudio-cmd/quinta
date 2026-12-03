@@ -1,0 +1,50 @@
+{
+  "demo": true,
+  "albums": [
+    {
+      "id": "morning",
+      "title": "Morning Rituals",
+      "genre": "Bossa nova · Acoustic soul",
+      "cover": "cover-morning.svg",
+      "tracks": [
+        {
+          "id": "test-1",
+          "number": "01",
+          "demo": true,
+          "title": "Teste 01",
+          "artist": "Quinta Sonora",
+          "src": "audio/test-01.wav"
+        },
+        {
+          "id": "test-2",
+          "number": "02",
+          "demo": true,
+          "title": "Teste 02",
+          "artist": "Quinta Sonora",
+          "src": "audio/test-02.wav"
+        }
+      ]
+    },
+    {
+      "id": "slow",
+      "title": "Tropical Slow Living",
+      "genre": "Brazilian lo-fi · Chillout",
+      "cover": "cover-slow.svg",
+      "tracks": []
+    },
+    {
+      "id": "golden",
+      "title": "Golden Hour",
+      "genre": "Brazilian deep house · Organic house",
+      "cover": "cover-golden.svg",
+      "tracks": []
+    },
+    {
+      "id": "river",
+      "title": "Between River & Sea",
+      "genre": "Sambass · Ambient",
+      "cover": "cover-river.svg",
+      "tracks": []
+    }
+  ]
+}
