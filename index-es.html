@@ -619,18 +619,19 @@ body,.font-sans,input,button,textarea,select{font-family:var(--quinta-ui)!import
 .qd-title{font-family:var(--quinta-serif);font-size:clamp(38px,4.6vw,58px);line-height:1.02;font-weight:400;margin:0 0 20px}
 .qd-title em{color:#426E31}
 .qd-intro{font-size:15px;line-height:1.75;color:#5B6456;margin:0;max-width:360px}
-.qd-shortcuts{display:flex;gap:20px;flex-wrap:wrap;margin:4px 0 14px}
-.qd-shortcuts button,.qd-tastes button{border:0;background:none;padding:5px 0;color:#6B4A2F;font:400 13px var(--quinta-ui);cursor:pointer;border-bottom:1px solid #D8C6AC}
-.qd-shortcuts button:hover,.qd-tastes button:hover{color:#1C4410;border-color:#996B46}
-.qd-fields{display:grid;grid-template-columns:1fr 1fr 130px;border-top:1px solid #D8C6AC;border-bottom:1px solid #D8C6AC}
+.qd-shortcuts{display:flex;gap:9px;flex-wrap:wrap;margin:4px 0 16px}
+.qd-shortcuts button,.qd-tastes button{border:1px solid #C9B48F;background:rgba(255,255,255,.55);padding:9px 15px;min-height:40px;border-radius:999px;color:#4A3A28;font:400 13px var(--quinta-ui);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.qd-shortcuts button:hover,.qd-tastes button:hover{color:#1C4410;border-color:#996B46;background:#fff}
+.qd-shortcuts button[aria-pressed="true"]{background:#E7DCC4;border-color:#996B46;color:#1C4410}
+.qd-fields{display:grid;grid-template-columns:1fr 1fr 130px;border:1px solid #D8C6AC;background:rgba(255,255,255,.45);border-radius:3px;padding:0 14px}
 .qd-fields label{padding:13px 14px 13px 0;font:700 10px var(--quinta-ui);letter-spacing:.16em;text-transform:uppercase;color:#6B7264}
 .qd-fields label+label{border-left:1px solid #E0D5BF;padding-left:14px}
 .qd-fields input,.qd-fields select{display:block;width:100%;border:0;background:transparent;color:#1C4410;font:400 17px var(--quinta-serif);padding:7px 0 2px;outline:none;border-radius:0}
 .qd-fields input:focus-visible,.qd-fields select:focus-visible,.qd-shortcuts button:focus-visible,.qd-tastes button:focus-visible,.qd-row a:focus-visible{outline:2px solid #996B46;outline-offset:3px}
-.qd-taste-label{font-size:12px;color:#6B7264;margin:18px 0 4px}
-.qd-tastes{display:flex;gap:18px;flex-wrap:wrap}
-.qd-tastes button{color:#5B6456;border-bottom-color:transparent}
-.qd-tastes button[aria-pressed="true"]{color:#1C4410;border-bottom-color:#996B46}
+.qd-taste-label{font-size:12px;color:#5B6456;margin:20px 0 9px}
+.qd-tastes{display:flex;gap:9px;flex-wrap:wrap}
+
+.qd-tastes button[aria-pressed="true"]{background:#1C4410;border-color:#1C4410;color:#F6F3EB}
 .qd-summary{font-family:var(--quinta-serif);font-style:italic;font-size:19px;color:#426E31;margin:22px 0 2px}
 .qd-list{margin:0;padding:0;list-style:none}
 .qd-row{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:15px 0;border-bottom:1px solid #E3D9C6;transition:opacity .25s}
@@ -1763,6 +1764,7 @@ function openShareModal(title, url) {
       guests:people,guestWord:people===1?cfg.guest:cfg.guests,
       fitting:fitting===1?cfg.fittingOne:fill(cfg.fittingMany,{count:fitting})
     });
+    root.querySelectorAll('[data-qd-nights]').forEach(b=>b.setAttribute('aria-pressed',String(parseInt(b.dataset.qdNights,10)===nights)));
     const ordered=[...cfg.rooms].sort((a,b)=>((b.cap>=people)-(a.cap>=people))||((taste&&b.tags.includes(taste))-(taste&&a.tags.includes(taste))));
     list.innerHTML=ordered.map(r=>{
       const fits=r.cap>=people;
