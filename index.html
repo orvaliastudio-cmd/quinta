@@ -611,7 +611,46 @@ body,.font-sans,input,button,textarea,select{font-family:var(--quinta-ui)!import
 }
 @media (min-width:900px) and (max-width:1150px){#navbar nav{gap:clamp(12px,1.6vw,20px)!important}#navbar .lang-switcher{margin-left:8px!important}#navbar .nav-cta,#navbar.scrolled .nav-cta{font-size:17px!important;padding:10px 12px!important}}
 </style>
-<style id="quinta-ambient-style">#quinta-ambient{position:fixed;z-index:36;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:10px;width:min(350px,calc(100vw - 32px));padding:8px 10px;background:#f6f3eb;color:#1c4410;border:1px solid #d8c6ac;border-radius:5px;box-shadow:0 4px 18px #182b2020;font:12px/1.3 Arial,sans-serif}#quinta-ambient[hidden]{display:none!important}#quinta-ambient img{width:42px;height:42px;object-fit:cover;border-radius:2px;flex-shrink:0}#quinta-ambient .qa-info{min-width:0;flex:1}#quinta-ambient strong,#quinta-ambient small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#quinta-ambient strong{font:600 13px/1.3 Georgia,serif}#quinta-ambient small{font-size:10px;color:#52674e;margin-top:3px}#quinta-ambient button,#quinta-ambient a{display:grid;place-items:center;min-height:44px;min-width:44px;color:inherit;text-decoration:none;background:transparent;border:0;cursor:pointer}#quinta-ambient button:focus-visible,#quinta-ambient a:focus-visible{outline:2px solid #996b46;outline-offset:2px}#quinta-ambient button{border:1px solid #d8c6ac;border-radius:50%;font-size:16px}#quinta-ambient a{font-size:10px;text-align:center;line-height:1.2;max-width:64px}#quinta-ambient a span{font-size:14px}#quinta-ambient .qa-error{color:#8b412c;font-size:10px;white-space:normal}#navbar .quinta-sonora-nav{white-space:nowrap;display:inline-flex;align-items:center;gap:5px}#navbar .quinta-sonora-nav svg{width:14px;height:14px;flex-shrink:0}@media(min-width:1360px){#navbar nav{gap:clamp(9px,1vw,19px)!important}#navbar .lang-switcher{margin-left:8px!important}#navbar .nav-logo{width:clamp(175px,17vw,260px)}}@media(max-width:767px){#quinta-ambient{left:10px;bottom:calc(9px + env(safe-area-inset-bottom,0px));width:min(340px,calc(100vw - 20px));padding:6px 8px;gap:8px}#quinta-mobile-book.is-visible~#quinta-ambient{bottom:calc(82px + env(safe-area-inset-bottom,0px))}#back-to-top{bottom:calc(160px + env(safe-area-inset-bottom,0px))!important}body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}}@media(max-height:680px){#mobile-menu>div{gap:12px!important}#mobile-menu .mobile-link{font-size:20px}}</style></head>
+<style id="quinta-ambient-style">#quinta-ambient{position:fixed;z-index:36;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:10px;width:min(350px,calc(100vw - 32px));padding:8px 10px;background:#f6f3eb;color:#1c4410;border:1px solid #d8c6ac;border-radius:5px;box-shadow:0 4px 18px #182b2020;font:12px/1.3 Arial,sans-serif}#quinta-ambient[hidden]{display:none!important}#quinta-ambient img{width:42px;height:42px;object-fit:cover;border-radius:2px;flex-shrink:0}#quinta-ambient .qa-info{min-width:0;flex:1}#quinta-ambient strong,#quinta-ambient small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#quinta-ambient strong{font:600 13px/1.3 Georgia,serif}#quinta-ambient small{font-size:10px;color:#52674e;margin-top:3px}#quinta-ambient button,#quinta-ambient a{display:grid;place-items:center;min-height:44px;min-width:44px;color:inherit;text-decoration:none;background:transparent;border:0;cursor:pointer}#quinta-ambient button:focus-visible,#quinta-ambient a:focus-visible{outline:2px solid #996b46;outline-offset:2px}#quinta-ambient button{border:1px solid #d8c6ac;border-radius:50%;font-size:16px}#quinta-ambient a{font-size:10px;text-align:center;line-height:1.2;max-width:64px}#quinta-ambient a span{font-size:14px}#quinta-ambient .qa-error{color:#8b412c;font-size:10px;white-space:normal}#navbar .quinta-sonora-nav{white-space:nowrap;display:inline-flex;align-items:center;gap:5px}#navbar .quinta-sonora-nav svg{width:14px;height:14px;flex-shrink:0}@media(min-width:1360px){#navbar nav{gap:clamp(9px,1vw,19px)!important}#navbar .lang-switcher{margin-left:8px!important}#navbar .nav-logo{width:clamp(175px,17vw,260px)}}@media(max-width:767px){#quinta-ambient{left:10px;bottom:calc(9px + env(safe-area-inset-bottom,0px));width:min(340px,calc(100vw - 20px));padding:6px 8px;gap:8px}#quinta-mobile-book.is-visible~#quinta-ambient{bottom:calc(82px + env(safe-area-inset-bottom,0px))}#back-to-top{bottom:calc(160px + env(safe-area-inset-bottom,0px))!important}body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}}@media(max-height:680px){#mobile-menu>div{gap:12px!important}#mobile-menu .mobile-link{font-size:20px}}</style>
+<style id="quinta-disponibilidade-style">
+#disponibilidade{background:#F6F3EB;color:#1C4410;padding:72px 24px 64px;border-bottom:1px solid #E3D9C6;scroll-margin-top:90px}
+.qd-inner{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:minmax(240px,.8fr) minmax(0,1.4fr);gap:clamp(36px,6vw,84px)}
+.qd-eyebrow{font:700 10px/1.4 var(--quinta-ui);letter-spacing:.28em;text-transform:uppercase;color:#996B46;margin:6px 0 18px}
+.qd-title{font-family:var(--quinta-serif);font-size:clamp(38px,4.6vw,58px);line-height:1.02;font-weight:400;margin:0 0 20px}
+.qd-title em{color:#426E31}
+.qd-intro{font-size:15px;line-height:1.75;color:#5B6456;margin:0;max-width:360px}
+.qd-shortcuts{display:flex;gap:20px;flex-wrap:wrap;margin:4px 0 14px}
+.qd-shortcuts button,.qd-tastes button{border:0;background:none;padding:5px 0;color:#6B4A2F;font:400 13px var(--quinta-ui);cursor:pointer;border-bottom:1px solid #D8C6AC}
+.qd-shortcuts button:hover,.qd-tastes button:hover{color:#1C4410;border-color:#996B46}
+.qd-fields{display:grid;grid-template-columns:1fr 1fr 130px;border-top:1px solid #D8C6AC;border-bottom:1px solid #D8C6AC}
+.qd-fields label{padding:13px 14px 13px 0;font:700 10px var(--quinta-ui);letter-spacing:.16em;text-transform:uppercase;color:#6B7264}
+.qd-fields label+label{border-left:1px solid #E0D5BF;padding-left:14px}
+.qd-fields input,.qd-fields select{display:block;width:100%;border:0;background:transparent;color:#1C4410;font:400 17px var(--quinta-serif);padding:7px 0 2px;outline:none;border-radius:0}
+.qd-fields input:focus-visible,.qd-fields select:focus-visible,.qd-shortcuts button:focus-visible,.qd-tastes button:focus-visible,.qd-row a:focus-visible{outline:2px solid #996B46;outline-offset:3px}
+.qd-taste-label{font-size:12px;color:#6B7264;margin:18px 0 4px}
+.qd-tastes{display:flex;gap:18px;flex-wrap:wrap}
+.qd-tastes button{color:#5B6456;border-bottom-color:transparent}
+.qd-tastes button[aria-pressed="true"]{color:#1C4410;border-bottom-color:#996B46}
+.qd-summary{font-family:var(--quinta-serif);font-style:italic;font-size:19px;color:#426E31;margin:22px 0 2px}
+.qd-list{margin:0;padding:0;list-style:none}
+.qd-row{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:15px 0;border-bottom:1px solid #E3D9C6;transition:opacity .25s}
+.qd-row strong{font-family:var(--quinta-serif);font-size:23px;font-weight:500}
+.qd-row small{display:block;font-size:12px;color:#6B7264;margin-top:2px}
+.qd-row a{color:#1C4410;text-decoration:none;border-bottom:1px solid #996B46;padding-bottom:3px;font-size:13px;white-space:nowrap}
+.qd-row a:hover{color:#426E31}
+.qd-row.qd-out{opacity:.42}
+.qd-reason{font-family:var(--quinta-serif);font-style:italic;font-size:14px;color:#6B4A2F;white-space:nowrap}
+.qd-note{font-size:12px;line-height:1.6;color:#6B7264;margin:18px 0 0}
+.qd-note em{font-family:var(--quinta-serif);font-size:15px;color:#426E31}
+.qd-note a{color:#1C4410;text-underline-offset:3px}
+.bungalow-card{transition:opacity .3s}
+.bungalow-card.qd-card-out{opacity:.45}
+.bungalow-card.qd-card-out .bungalow-reservation-btn{pointer-events:none}
+@media(max-width:820px){.qd-inner{grid-template-columns:1fr;gap:30px}.qd-intro{max-width:560px}}
+@media(max-width:560px){#disponibilidade{padding:56px 20px 52px}.qd-fields{grid-template-columns:1fr 1fr}.qd-fields label:last-child{grid-column:1/-1;border-left:0;border-top:1px solid #E0D5BF;padding-left:0}.qd-row strong{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.qd-row,.bungalow-card{transition:none}}
+</style>
+</head>
 <body class="bg-areiaclara text-preto font-sans selection:bg-terra selection:text-white relative">
 <a href="#quinta-main" class="quinta-skip">Pular para o conteúdo</a>
 
@@ -627,7 +666,7 @@ body,.font-sans,input,button,textarea,select{font-family:var(--quinta-ui)!import
             <a href="#experiencia" class="nav-link text-xs uppercase tracking-[0.2em] text-white/90 hover:text-white transition-colors" aria-label="Experiência">Experiência</a>
             <a href="#como-chegar" class="nav-link text-xs uppercase tracking-[0.2em] text-white/90 hover:text-white transition-colors" aria-label="Como Chegar">Como Chegar</a>
             <a href="/quinta-sonora-previa/" class="nav-link quinta-sonora-nav text-xs uppercase tracking-[0.2em] text-white/90 hover:text-white transition-colors"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13M9 18c0 1.7-1.5 3-3.5 3S2 20 2 18.5 3.5 16 5.5 16c1.4 0 2.7.7 3.5 2ZM20 16c0 1.7-1.5 3-3.5 3S13 18 13 16.5 14.5 14 16.5 14c1.4 0 2.7.7 3.5 2Z"/></svg>Quinta Sonora</a>
-            <a href="#bangalos" class="nav-cta border border-white/40 text-white text-[10px] uppercase tracking-[0.3em] py-3 px-8 rounded-sm hover:bg-preto hover:border-preto transition-all duration-500 hover:-translate-y-0.5" aria-label="Reservar estadia">Reservar estadia</a>
+            <a href="#disponibilidade" class="nav-cta border border-white/40 text-white text-[10px] uppercase tracking-[0.3em] py-3 px-8 rounded-sm hover:bg-preto hover:border-preto transition-all duration-500 hover:-translate-y-0.5" aria-label="Reservar estadia">Reservar estadia</a>
             
             <!-- Language Switcher Desktop -->
             <div class="lang-switcher hidden md:flex items-center gap-2 ml-8">
@@ -657,7 +696,7 @@ body,.font-sans,input,button,textarea,select{font-family:var(--quinta-ui)!import
             <a href="#experiencia" class="mobile-link text-white font-serif text-2xl tracking-wide" aria-label="Experiência">Experiência</a>
             <a href="#como-chegar" class="mobile-link text-white font-serif text-2xl tracking-wide" aria-label="Como Chegar">Como Chegar</a>
             <a href="/quinta-sonora-previa/" class="mobile-link text-white font-serif text-2xl tracking-wide">Quinta Sonora</a>
-            <a href="#bangalos" class="mobile-link mt-8 border border-terra text-terra font-sans text-xs uppercase tracking-[0.3em] py-4 px-10 hover:bg-terra hover:text-white transition-all duration-500" aria-label="Reservar sua Estadia">Reservar sua Estadia</a>
+            <a href="#disponibilidade" class="mobile-link mt-8 border border-terra text-terra font-sans text-xs uppercase tracking-[0.3em] py-4 px-10 hover:bg-terra hover:text-white transition-all duration-500" aria-label="Reservar sua Estadia">Reservar sua Estadia</a>
             
             <!-- Language Switcher Mobile -->
             <div class="lang-switcher flex items-center gap-2 mt-4">
@@ -688,7 +727,7 @@ body,.font-sans,input,button,textarea,select{font-family:var(--quinta-ui)!import
             <p class="font-serif text-lg md:text-2xl italic font-light mb-12 text-white/90 tracking-wide max-w-2xl mx-auto hero-subtitle-shadow">Cinco bangalôs em um jardim tropical. Um jeito único de viver Caraíva.</p>
             
             <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
-                <a href="#bangalos" class="cta-primary font-sans text-[10px] md:text-xs uppercase tracking-[0.3em] py-5 px-12 rounded-sm shadow-xl" aria-label="Consultar disponibilidade">Consultar disponibilidade</a>
+                <a href="#disponibilidade" class="cta-primary font-sans text-[10px] md:text-xs uppercase tracking-[0.3em] py-5 px-12 rounded-sm shadow-xl" aria-label="Consultar disponibilidade">Consultar disponibilidade</a>
                 <a href="#conceito" class="text-white/70 hover:text-white font-sans text-[10px] md:text-xs uppercase tracking-[0.3em] transition-colors flex items-center gap-3 group" aria-label="Descobrir a Quinta">
                     Descobrir a Quinta
                     <svg class="w-4 h-4 transform group-hover:translate-y-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
@@ -697,6 +736,30 @@ body,.font-sans,input,button,textarea,select{font-family:var(--quinta-ui)!import
         </div>
     </section>
 <div class="quinta-facts"><div class="quinta-facts-inner"><div class="quinta-fact"><strong>5</strong><span>Bangalôs</span></div><div class="quinta-fact"><strong>3.200 m²</strong><span>Área da propriedade</span></div><div class="quinta-fact"><strong>120 m</strong><span>Da praia</span></div></div></div>
+
+    <section id="disponibilidade" aria-labelledby="qd-title">
+        <div class="qd-inner">
+            <div>
+                <p class="qd-eyebrow">Disponibilidade</p>
+                <h2 class="qd-title" id="qd-title">Descubra o bangalô <em>que combina com você.</em></h2>
+                <p class="qd-intro">Conta pra gente quando vem e quantas pessoas são. A gente já separa os bangalôs que recebem o seu grupo, e cada um abre no Airbnb com as datas preenchidas.</p>
+            </div>
+            <div>
+                <div class="qd-shortcuts"><button type="button" data-qd-nights="2">um fim de semana</button><button type="button" data-qd-nights="4">quatro noites</button><button type="button" data-qd-nights="7">uma semana</button></div>
+                <div class="qd-fields">
+                    <label>Chegada<input type="date" data-qd-arrival></label>
+                    <label>Saída<input type="date" data-qd-departure></label>
+                    <label>Hóspedes<select data-qd-guests><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+                </div>
+                <p class="qd-taste-label">E o que você mais quer viver?</p>
+                <div class="qd-tastes"><button type="button" data-qd-taste="rio" aria-pressed="false">vista do rio</button><button type="button" data-qd-taste="piscina" aria-pressed="false">frente para a piscina</button><button type="button" data-qd-taste="jardim" aria-pressed="false">banho no jardim</button><button type="button" data-qd-taste="quartos" aria-pressed="false">dois quartos</button></div>
+                <p class="qd-summary" data-qd-summary aria-live="polite"></p>
+                <ul class="qd-list" data-qd-list></ul>
+                <p class="qd-note"><em>Sem pressa.</em> A disponibilidade e o valor final aparecem no Airbnb, onde a reserva é feita. Se nenhuma data servir, chama a gente no <a href="https://www.instagram.com/quintadecaraiva" target="_blank" rel="noopener noreferrer">Instagram</a> que a gente ajuda a pensar.</p>
+            </div>
+        </div>
+    </section>
+
 
 
     <!-- About Caraíva Section (SEO Rich) -->
@@ -1197,7 +1260,7 @@ body,.font-sans,input,button,textarea,select{font-family:var(--quinta-ui)!import
             <p class="text-cinza font-light text-base md:text-lg mb-16 max-w-xl mx-auto">
                 Escolha seu bangalô e consulte as datas e os valores diretamente no Airbnb.
             </p>
-            <a href="#bangalos" class="quinta-final-book">Consultar disponibilidade</a>
+            <a href="#disponibilidade" class="quinta-final-book">Consultar disponibilidade</a>
         </div>
     </section>
 
@@ -1663,7 +1726,7 @@ function openShareModal(title, url) {
     </script>
 
 
-<div class="quinta-mobile-book" id="quinta-mobile-book" inert><a href="#como-chegar">Como chegar</a><a class="quinta-book-primary" href="#bangalos">Reservar estadia</a></div>
+<div class="quinta-mobile-book" id="quinta-mobile-book" inert><a href="#como-chegar">Como chegar</a><a class="quinta-book-primary" href="#disponibilidade">Reservar estadia</a></div>
 <script>
 (function(){
  const bar=document.getElementById('quinta-mobile-book'),hero=document.querySelector('.quinta-hero'),menu=document.getElementById('mobile-menu');
@@ -1676,4 +1739,66 @@ function openShareModal(title, url) {
  update();
  bar.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{const dest=document.querySelector(a.hash);if(!dest)return;e.preventDefault();dest.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}));
 })();
-</script><script>(function(){for(const [id,close] of [['lightbox','lightbox-close'],['share-modal','share-close']]){const dialog=document.getElementById(id);dialog.addEventListener('keydown',e=>{if(e.key==='Escape'&&id==='share-modal'){e.preventDefault();document.getElementById(close).click()}if(e.key==='Tab'){const els=[...dialog.querySelectorAll('button,a[href]')].filter(x=>x.getClientRects().length&&!x.disabled);if(!els.length)return;const first=els[0],last=els[els.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});}})();</script><script>(()=>{const n=document.getElementById("navbar");const set=()=>{if(!n.classList.contains("scrolled"))document.documentElement.style.setProperty("--quinta-header-height",n.offsetHeight+"px")};set();window.addEventListener("resize",set);if("ResizeObserver" in window)new ResizeObserver(set).observe(n)})();</script><aside id="quinta-ambient" aria-label="Trilha sonora da Quinta"><img src="/quinta-sonora-previa/organic-luxury-vol-01-oficial.png" width="42" height="42" alt=""><div class="qa-info"><strong id="qa-track">Quinta Sonora</strong><small id="qa-label">Ouvir trilha · Organic Luxury</small><span class="qa-error" id="qa-error" role="status"></span></div><button type="button" id="qa-play" aria-label="Ouvir trilha" title="Ouvir trilha">▶</button><a id="qa-album" href="/quinta-sonora-previa/" aria-label="Álbum completo"> Álbum completo <span aria-hidden="true">↗</span></a><audio id="qa-audio" preload="none" playsinline></audio></aside><script>window.QuintaAmbientConfig={"lang":"pt","play":"Ouvir trilha","pause":"Pausar trilha","error":"Não foi possível reproduzir. Tente novamente.","tracks":[{"id":"manha-na-quinta","title":"Manhã na Quinta","src":"/quinta-sonora-previa/audio/manha-na-quinta.mp3"},{"id":"entre-folhas-e-madeira","title":"Entre Folhas e Madeira","src":"/quinta-sonora-previa/audio/entre-folhas-e-madeira.mp3"},{"id":"o-essencial-com-muito-charme","title":"O Essencial com Muito Charme","src":"/quinta-sonora-previa/audio/o-essencial-com-muito-charme.mp3"},{"id":"do-outro-lado-da-janela","title":"Do Outro Lado da Janela","src":"/quinta-sonora-previa/audio/do-outro-lado-da-janela.mp3"},{"id":"reservado-por-natureza","title":"Reservado por Natureza","src":"/quinta-sonora-previa/audio/reservado-por-natureza.mp3"},{"id":"sem-pressa","title":"Sem Pressa","src":"/quinta-sonora-previa/audio/sem-pressa.mp3"},{"id":"aguas-de-caraiva","title":"Águas de Caraíva","src":"/quinta-sonora-previa/audio/aguas-de-caraiva.mp3"},{"id":"correnteza-sambass-edition","title":"Correnteza — Sambass Edition","src":"/quinta-sonora-previa/audio/correnteza-sambass-edition.mp3"},{"id":"por-de-sol-organico","title":"Pôr do Sol","src":"/quinta-sonora-previa/audio/por-de-sol-organico.mp3"},{"id":"quando-o-rio-vira-ouro","title":"Quando o Rio Vira Ouro","src":"/quinta-sonora-previa/audio/quando-o-rio-vira-ouro.mp3"}],"cover":"/quinta-sonora-previa/organic-luxury-vol-01-oficial.png"};</script><script src="/quinta-sonora-previa/ambient.js" defer></script></body></html>
+</script><script>(function(){for(const [id,close] of [['lightbox','lightbox-close'],['share-modal','share-close']]){const dialog=document.getElementById(id);dialog.addEventListener('keydown',e=>{if(e.key==='Escape'&&id==='share-modal'){e.preventDefault();document.getElementById(close).click()}if(e.key==='Tab'){const els=[...dialog.querySelectorAll('button,a[href]')].filter(x=>x.getClientRects().length&&!x.disabled);if(!els.length)return;const first=els[0],last=els[els.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});}})();</script><script>(()=>{const n=document.getElementById("navbar");const set=()=>{if(!n.classList.contains("scrolled"))document.documentElement.style.setProperty("--quinta-header-height",n.offsetHeight+"px")};set();window.addEventListener("resize",set);if("ResizeObserver" in window)new ResizeObserver(set).observe(n)})();</script><aside id="quinta-ambient" aria-label="Trilha sonora da Quinta"><img src="/quinta-sonora-previa/organic-luxury-vol-01-oficial.png" width="42" height="42" alt=""><div class="qa-info"><strong id="qa-track">Quinta Sonora</strong><small id="qa-label">Ouvir trilha · Organic Luxury</small><span class="qa-error" id="qa-error" role="status"></span></div><button type="button" id="qa-play" aria-label="Ouvir trilha" title="Ouvir trilha">▶</button><a id="qa-album" href="/quinta-sonora-previa/" aria-label="Álbum completo"> Álbum completo <span aria-hidden="true">↗</span></a><audio id="qa-audio" preload="none" playsinline></audio></aside><script>window.QuintaAmbientConfig={"lang":"pt","play":"Ouvir trilha","pause":"Pausar trilha","error":"Não foi possível reproduzir. Tente novamente.","tracks":[{"id":"manha-na-quinta","title":"Manhã na Quinta","src":"/quinta-sonora-previa/audio/manha-na-quinta.mp3"},{"id":"entre-folhas-e-madeira","title":"Entre Folhas e Madeira","src":"/quinta-sonora-previa/audio/entre-folhas-e-madeira.mp3"},{"id":"o-essencial-com-muito-charme","title":"O Essencial com Muito Charme","src":"/quinta-sonora-previa/audio/o-essencial-com-muito-charme.mp3"},{"id":"do-outro-lado-da-janela","title":"Do Outro Lado da Janela","src":"/quinta-sonora-previa/audio/do-outro-lado-da-janela.mp3"},{"id":"reservado-por-natureza","title":"Reservado por Natureza","src":"/quinta-sonora-previa/audio/reservado-por-natureza.mp3"},{"id":"sem-pressa","title":"Sem Pressa","src":"/quinta-sonora-previa/audio/sem-pressa.mp3"},{"id":"aguas-de-caraiva","title":"Águas de Caraíva","src":"/quinta-sonora-previa/audio/aguas-de-caraiva.mp3"},{"id":"correnteza-sambass-edition","title":"Correnteza — Sambass Edition","src":"/quinta-sonora-previa/audio/correnteza-sambass-edition.mp3"},{"id":"por-de-sol-organico","title":"Pôr do Sol","src":"/quinta-sonora-previa/audio/por-de-sol-organico.mp3"},{"id":"quando-o-rio-vira-ouro","title":"Quando o Rio Vira Ouro","src":"/quinta-sonora-previa/audio/quando-o-rio-vira-ouro.mp3"}],"cover":"/quinta-sonora-previa/organic-luxury-vol-01-oficial.png"};</script><script src="/quinta-sonora-previa/ambient.js" defer></script><script>window.QuintaDisponibilidadeConfig={"summary": "{nights} {nightWord}, {guests} {guestWord}. {fitting}", "night": "noite", "nights": "noites", "guest": "hóspede", "guests": "hóspedes", "fittingOne": "Um bangalô recebe o seu grupo:", "fittingMany": "{count} bangalôs recebem o seu grupo:", "sleeps": "recebe até {count}", "seeDates": "ver nas datas", "rooms": [{"name": "Bangalô I", "desc": "varanda privativa com vista para o rio", "cap": 2, "id": "1357428614552989180", "tags": ["rio"]}, {"name": "Bangalô II", "desc": "vista do rio, mezanino e sofá-cama", "cap": 4, "id": "1357441528256086507", "tags": ["rio"]}, {"name": "Bangalô III", "desc": "banheiro amplo integrado ao jardim", "cap": 2, "id": "1357448439624029935", "tags": ["jardim"]}, {"name": "Bangalô IV", "desc": "de frente para a piscina, mezanino para uma terceira pessoa", "cap": 3, "id": "1357455516862881103", "tags": ["piscina", "jardim"]}, {"name": "Bangalô V", "desc": "dois quartos e banheiro com teto de vidro", "cap": 4, "id": "1357463064651746687", "tags": ["quartos"]}]};</script>
+<script id="quinta-disponibilidade-script">
+(function(){
+  const cfg=window.QuintaDisponibilidadeConfig;
+  const root=document.getElementById('disponibilidade');
+  if(!cfg||!root)return;
+  const arrival=root.querySelector('[data-qd-arrival]');
+  const departure=root.querySelector('[data-qd-departure]');
+  const guests=root.querySelector('[data-qd-guests]');
+  const summary=root.querySelector('[data-qd-summary]');
+  const list=root.querySelector('[data-qd-list]');
+  let taste='';
+  const iso=d=>{const x=new Date(d.getTime()-d.getTimezoneOffset()*60000);return x.toISOString().slice(0,10)};
+  const parse=s=>new Date(s+'T12:00:00');
+  const add=(s,n)=>{const d=parse(s);d.setDate(d.getDate()+n);return iso(d)};
+  const today=iso(new Date());
+  arrival.min=today;
+  let saved=null;
+  try{saved=JSON.parse(localStorage.getItem('quinta-disponibilidade')||'null')}catch(e){}
+  arrival.value=saved&&saved.arrival>=today?saved.arrival:add(today,7);
+  departure.value=saved&&saved.departure>arrival.value?saved.departure:add(arrival.value,2);
+  guests.value=saved&&saved.guests?String(saved.guests):'2';
+  function fill(tpl,values){return tpl.replace(/\{(\w+)\}/g,(_,k)=>values[k])}
+  function render(){
+    departure.min=add(arrival.value,1);
+    if(departure.value<=arrival.value)departure.value=departure.min;
+    const nights=Math.round((parse(departure.value)-parse(arrival.value))/86400000);
+    const people=parseInt(guests.value,10);
+    const fitting=cfg.rooms.filter(r=>r.cap>=people).length;
+    summary.textContent=fill(cfg.summary,{
+      nights:nights,nightWord:nights===1?cfg.night:cfg.nights,
+      guests:people,guestWord:people===1?cfg.guest:cfg.guests,
+      fitting:fitting===1?cfg.fittingOne:fill(cfg.fittingMany,{count:fitting})
+    });
+    const ordered=[...cfg.rooms].sort((a,b)=>((b.cap>=people)-(a.cap>=people))||((taste&&b.tags.includes(taste))-(taste&&a.tags.includes(taste))));
+    list.innerHTML=ordered.map(r=>{
+      const fits=r.cap>=people;
+      const href='https://www.airbnb.com.br/rooms/'+r.id+'?check_in='+arrival.value+'&check_out='+departure.value+'&adults='+people;
+      const meta=r.desc+' · '+fill(cfg.sleeps,{count:r.cap});
+      return '<li class="qd-row'+(fits?'':' qd-out')+'"><div><strong>'+r.name+'</strong><small>'+meta+'</small></div>'+
+        (fits?'<a href="'+href+'" target="_blank" rel="nofollow noopener noreferrer">'+cfg.seeDates+'</a>'
+             :'<span class="qd-reason">'+fill(cfg.sleeps,{count:r.cap})+'</span>')+'</li>';
+    }).join('');
+    cfg.rooms.forEach((r,idx)=>{
+      const card=document.querySelector('.quinta-b0'+(idx+1));
+      if(!card)return;
+      card.classList.toggle('qd-card-out',r.cap<people);
+      const btn=card.querySelector('.bungalow-reservation-btn');
+      if(btn)btn.href='https://www.airbnb.com.br/rooms/'+r.id+'?check_in='+arrival.value+'&check_out='+departure.value+'&adults='+people;
+    });
+    try{localStorage.setItem('quinta-disponibilidade',JSON.stringify({arrival:arrival.value,departure:departure.value,guests:people}))}catch(e){}
+  }
+  root.querySelectorAll('[data-qd-nights]').forEach(b=>b.addEventListener('click',()=>{departure.value=add(arrival.value,parseInt(b.dataset.qdNights,10));render()}));
+  root.querySelectorAll('[data-qd-taste]').forEach(b=>b.addEventListener('click',()=>{
+    taste=taste===b.dataset.qdTaste?'':b.dataset.qdTaste;
+    root.querySelectorAll('[data-qd-taste]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.qdTaste===taste)));
+    render();
+  }));
+  [arrival,departure,guests].forEach(el=>el.addEventListener('change',render));
+  render();
+})();
+</script>
+</body></html>
